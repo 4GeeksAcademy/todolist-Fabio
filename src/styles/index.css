@@ -1,11 +1,65 @@
-/* 
+.delete-btn {
+    opacity: 0;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+.todo-item:hover .delete-btn {
+    opacity: 1;
+}
+.left-padding {
+    padding-left:3rem;
+}
 
-*/
+.todos-title {
+    font-weight: 300;
+    font-size: 3rem;
+    color: #ff69b4;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.list-group-item {
+    border-radius: 0 !important;
+    border-width: 1px;
+    border-color: #ddd;
+}
+.form-control {
+    border-radius: 0 !important;
+    border-width: 1px;
+    border-color: #ddd;
+    margin-bottom: 0 !important;
+}
+
+.form-control:focus{
+    outline: none !important;
+    box-shadow: none !important;
+    border-color: #ddd !important;
+}
+
+.list-group {
+    margin-top: 0 !important;
+}
+.list-group-item:first-child {
+    border-top: 0 !important;
+}
+
+.items-left {
+    font-size: 0.75rem;
+}
+
+.todo-shadow {
+  height: 5px;               
+  border: 1px solid #ddd;
+  border-top: none;
+  margin: 0 auto;
+  background: #fff;
+}
+
+.shadow-1 {
+  width: 99%;
+}
+
+.shadow-2 {
+  width: 98%;
+}
